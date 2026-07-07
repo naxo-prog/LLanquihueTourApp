@@ -1,0 +1,5 @@
+TourLagoLlanquihue;Lacustre;35000
+RutadelosVolcanes;Aventura;50000
+SaboresdelSur;Gastronomico;45000
+PuertoVarasCultural;Cultural;25000
+ExcursionFrutillar;Cultural;30000
