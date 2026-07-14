@@ -4,14 +4,16 @@
 
 Aplicación desarrollada en Java para gestionar los servicios turísticos de la agencia **Llanquihue Tour**.
 
-Este proyecto fue desarrollado utilizando los principios de la Programación Orientada a Objetos (POO) e incorpora:
+Durante el desarrollo del proyecto se implementaron los principales conceptos de Programación Orientada a Objetos (POO), incluyendo:
 
 - Encapsulamiento.
 - Composición.
 - Herencia.
 - Polimorfismo.
-- Organización por paquetes.
-- Uso de colecciones (`ArrayList` y `List`).
+- Interfaces.
+- Uso de `instanceof`.
+- Colecciones (`ArrayList` y `List`).
+- Interfaz gráfica utilizando `JOptionPane`.
 
 ## Estructura del Proyecto
 
@@ -36,13 +38,16 @@ LlanquihueTourApp
 
 ## Funcionalidades
 
-- Lectura de tours desde un archivo de texto.
+- Carga de tours desde un archivo de texto.
 - Búsqueda de tours por nombre.
 - Búsqueda de tours por tipo.
 - Búsqueda de tours por precio.
 - Gestión de servicios turísticos mediante herencia.
 - Aplicación de polimorfismo utilizando una colección `List<ServicioTuristico>`.
-- Recorrido de la colección mediante un bucle `for-each`.
+- Implementación de la interfaz `Registrable`.
+- Uso de `instanceof` para identificar tipos de objetos.
+- Registro de entidades mediante una interfaz gráfica con `JOptionPane`.
+- Visualización de los registros creados desde la interfaz gráfica.
 
 ## Tecnologías Utilizadas
 
@@ -53,9 +58,12 @@ LlanquihueTourApp
 ## Instrucciones de Ejecución
 
 1. Abrir el proyecto en IntelliJ IDEA.
-2. Verificar que el archivo `tours.txt` se encuentre en `src/main/resources`.
-3. Ejecutar la clase `Main.java`.
-4. Los resultados se mostrarán en la consola.
+2. Ejecutar la clase `Main.java`.
+3. Utilizar el menú gráfico para:
+    - Registrar un guía.
+    - Registrar una ruta gastronómica.
+    - Visualizar los registros almacenados.
+4. Salir de la aplicación cuando finalice.
 
 ## Autor
 

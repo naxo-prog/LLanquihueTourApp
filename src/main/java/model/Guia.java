@@ -1,6 +1,6 @@
 package model;
 
-public class Guia {
+public class Guia implements Registrable {
 
     private String nombre;
     private String especialidad;
@@ -35,6 +35,14 @@ public class Guia {
     public void setExperiencia(int experiencia) {
         this.experiencia = experiencia;
     }
+
+   @Override
+
+   public String mostrarResumen() {
+
+        return "Guia: " + nombre +
+                " - Especialidad: " + especialidad;
+   }
 
     @Override
     public String toString() {

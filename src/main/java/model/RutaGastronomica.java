@@ -20,6 +20,8 @@ public class RutaGastronomica extends ServicioTuristico{
         this.numeroDeParadas = numeroDeParadas;
     }
 
+
+
     @Override
     public String mostrarInformacion() {
 
@@ -32,6 +34,17 @@ public class RutaGastronomica extends ServicioTuristico{
                 + numeroDeParadas;
 
     }
+
+    @Override
+    public String mostrarResumen() {
+
+        return "Ruta Gastronómica: "
+                + getNombre()
+                + " (" + getDuracionHoras()
+                + " horas)";
+
+    }
+
 
     @Override
     public String toString() {
